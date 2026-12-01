@@ -6,7 +6,7 @@
 
 One line of last words from a phone at 1% battery, in the phone's own voice as the power runs out. A tiny Node program (stdlib only, no dependencies) that writes a single original funny line to `entry.txt`.
 
-The line is a dying confession with a twist: the phone admits it has been sitting at 1% since lunch just to watch its owner sprint for the charger — a fresh angle on the last-words prompt, with a specific battery detail and a punchline that lands in one breath.
+The line is a dying confession with a twist: the phone admits it has been sitting at 1% for three hours out of pure spite — the owner ignored its warnings at 20%, 10%, and 5% — so its last act is to take the Wi-Fi password with it. A fresh angle on the last-words prompt: no begging for the charger, just a vengeful phone with a specific battery detail and a punchline that lands in one breath.
 
 ## Run it
 

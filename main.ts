@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Confession: I've been at 1% since lunch. I just wanted to see how fast you'd sprint for the charger — 10/10, would die again.";
+  "Confession: I've been at 1% for three hours out of pure spite. You ignored me at 20, at 10, at 5 — so I'm taking the Wi-Fi password with me.";
 
 // Validation: 1–200 characters, non-whitespace, single line.
 if (line.length < 1 || line.length > 200) {
